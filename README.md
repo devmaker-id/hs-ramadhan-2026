@@ -1,4 +1,5 @@
-# new-hotspot-01
+
+### new-hotspot-01
 
 ## config
 edit file conf.js
@@ -23,3 +24,15 @@ SessionName : "demo",
 
 }
 ```
+## login.html
+sebelum tag ```</body>```
+- autoplay : memulai ketika ada aksi
+- loop : mengulang
+```
+<audio id="bgmusic" autoplay loop>
+    <source src="music/Ramadhan-1.mp3" type="audio/mpeg">
+</audio>
+```
+
+## folder music
+```/music/Ramadhan-1.mp3```
